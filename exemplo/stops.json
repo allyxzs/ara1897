@@ -1,0 +1,92 @@
+{
+  "budgetUsd": 2500,
+  "month": 5,
+  "stops": [
+    {
+      "city": "Cusco",
+      "country": "Peru",
+      "days": 5,
+      "dailyCostUsd": 45,
+      "altitudeM": 3400,
+      "bestMonths": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "city": "La Paz",
+      "country": "Bolivia",
+      "days": 3,
+      "dailyCostUsd": 35,
+      "altitudeM": 3640,
+      "bestMonths": [
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "city": "San Pedro de Atacama",
+      "country": "Chile",
+      "days": 4,
+      "dailyCostUsd": 70,
+      "altitudeM": 2400,
+      "bestMonths": [
+        3,
+        4,
+        5,
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "city": "Buenos Aires",
+      "country": "Argentina",
+      "days": 4,
+      "dailyCostUsd": 55,
+      "altitudeM": 25,
+      "bestMonths": [
+        3,
+        4,
+        5,
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "city": "Montevideo",
+      "country": "Uruguay",
+      "days": 2,
+      "dailyCostUsd": 50,
+      "altitudeM": 40,
+      "bestMonths": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "city": "Rio de Janeiro",
+      "country": "Brazil",
+      "days": 4,
+      "dailyCostUsd": 60,
+      "altitudeM": 10,
+      "bestMonths": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    }
+  ]
+}
